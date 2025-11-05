@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visuals Emotion - Arte que Conecta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-gradient-to-br from-slate-950 via-purple-950 to-slate-950 text-white">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-xl border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <span class="text-xl font-semibold tracking-tight">Visuals Emotion</span>
+                </div>
+                
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#galeria" class="text-sm text-slate-300 hover:text-white transition-colors">Galeria</a>
+                    <a href="#emocoes" class="text-sm text-slate-300 hover:text-white transition-colors">Emoções</a>
+                    <a href="#sobre" class="text-sm text-slate-300 hover:text-white transition-colors">Sobre</a>
+                    <a href="#contato" class="text-sm text-slate-300 hover:text-white transition-colors">Contato</a>
+                </div>
+                
+                <button class="px-5 py-2 bg-white text-slate-950 rounded-lg text-sm font-medium hover:bg-slate-100 transition-colors">
+                    Explorar
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center px-6 pt-20 overflow-hidden">
+        <!-- Decorative elements -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-purple-500/20 rounded-full blur-3xl emotion-pulse"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-pink-500/20 rounded-full blur-3xl emotion-pulse" style="animation-delay: 1.5s;"></div>
+        </div>
+        
+        <div class="relative max-w-6xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/5 border border-white/10 rounded-full mb-8 hover-lift">
+                <i data-lucide="sparkles" class="w-4 h-4 text-purple-400"></i>
+                <span class="text-sm text-slate-300">Onde a arte encontra a alma</span>
+            </div>
+            
+            <h1 class="text-6xl md:text-8xl font-display font-semibold tracking-tight mb-6">
+                <span class="gradient-text">Visuals</span><br/>
+                <span class="text-white">Emotion</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto mb-12 leading-relaxed">
+                Explore uma coleção única de artes visuais que despertam emoções profundas e criam conexões humanas através da expressão artística.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <button class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl text-white font-medium hover:shadow-2xl hover:shadow-purple-500/50 transition-all hover-lift">
+                    <span class="flex items-center justify-center gap-2">
+                        Iniciar Jornada
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </span>
+                </button>
+                <button class="w-full sm:w-auto px-8 py-4 bg-white/5 border border-white/10 rounded-xl text-white font-medium hover:bg-white/10 transition-colors hover-lift">
+                    <span class="flex items-center justify-center gap-2">
+                        <i data-lucide="play-circle" class="w-5 h-5"></i>
+                        Ver Apresentação
+                    </span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2">
+            <div class="flex flex-col items-center gap-2 text-slate-400">
+                <span class="text-xs uppercase tracking-wider">Role para explorar</span>
+                <i data-lucide="chevron-down" class="w-5 h-5 animate-bounce"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emotions Grid -->
+    <section id="emocoes" class="py-24 px-6 relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-display font-semibold tracking-tight mb-4">
+                    Emoções em <span class="gradient-text">Movimento</span>
+                </h2>
+                <p class="text-slate-400 text-lg max-w-2xl mx-auto">
+                    Cada obra é uma porta para um universo emocional único
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <!-- Emotion Card 1 -->
+                <div class="art-card group relative overflow-hidden rounded-2xl aspect-square bg-gradient-to-br from-blue-500/20 to-cyan-500/20 border border-white/10 hover:border-blue-400/50 cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=400&h=400&fit=crop" alt="Serenidade" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <div class="flex items-center gap-2 mb-2">
+                            <i data-lucide="waves" class="w-5 h-5 text-cyan-400"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-1">Serenidade</h3>
+                        <p class="text-sm text-slate-400">Paz interior</p>
+                    </div>
+                </div>
+                
+                <!-- Emotion Card 2 -->
+                <div class="art-card group relative overflow-hidden rounded-2xl aspect-square bg-gradient-to-br from-red-500/20 to-orange-500/20 border border-white/10 hover:border-red-400/50 cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?w=400&h=400&fit=crop" alt="Paixão" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <div class="flex items-center gap-2 mb-2">
+                            <i data-lucide="flame" class="w-5 h-5 text-orange-400"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-1">Paixão</h3>
+                        <p class="text-sm text-slate-400">Energia vital</p>
+                    </div>
+                </div>
+                
+                <!-- Emotion Card 3 -->
+                <div class="art-card group relative overflow-hidden rounded-2xl aspect-square bg-gradient-to-br from-purple-500/20 to-pink-500/20 border border-white/10 hover:border-purple-400/50 cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1620503374956-c942862f0372?w=400&h=400&fit=crop" alt="Mistério" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <div class="flex items-center gap-2 mb-2">
+                            <i data-lucide="sparkles" class="w-5 h-5 text-purple-400"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-1">Mistério</h3>
+                        <p class="text-sm text-slate-400">Enigma profundo</p>
+                    </div>
+                </div>
+                
+                <!-- Emotion Card 4 -->
+                <div class="art-card group relative overflow-hidden rounded-2xl aspect-square bg-gradient-to-br from-green-500/20 to-emerald-500/20 border border-white/10 hover:border-green-400/50 cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1618172193622-ae2d025f4032?w=400&h=400&fit=crop" alt="Esperança" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/50 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6">
+                        <div class="flex items-center gap-2 mb-2">
+                            <i data-lucide="sun" class="w-5 h-5 text-emerald-400"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-1">Esperança</h3>
+                        <p class="text-sm text-slate-400">Novo amanhecer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Gallery -->
+    <section id="galeria" class="py-24 px-6 bg-slate-950/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between mb-16">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-display font-semibold tracking-tight mb-4">
+                        Galeria <span class="gradient-text">Destacada</span>
+                    </h2>
+                    <p class="text-slate-400 text-lg">Obras selecionadas que tocam a alma</p>
+                </div>
+                <button class="mt-6 md:mt-0 px-6 py-3 bg-white/5 border border-white/10 rounded-lg text-sm font-medium hover:bg-white/10 transition-colors hover-lift">
+                    Ver Todas as Obras
+                </button>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Gallery Item 1 -->
+                <div class="art-card group relative overflow-hidden rounded-2xl bg-white/5 border border-white/10 hover:border-white/20 cursor-pointer">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1759262052961-9c45bc5ab189?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=627" alt="Arte 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="px-3 py-1 bg-purple-500/20 text-purple-300 text-xs rounded-full border border-purple-500/30">Abstrato</span>
+                            <span class="text-xs text-slate-500">•</span>
+                            <span class="text-xs text-slate-400">2024</span>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Reflexões Internas</h3>
+                        <p class="text-sm text-slate-400 mb-4">Uma exploração visual da mente subconsciente</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full"></div>
+                                <span class="text-sm text-slate-300">Marina Silva</span>
+                            </div>
+                            <i data-lucide="heart" class="w-5 h-5 text-slate-400 hover:text-pink-400 transition-colors cursor-pointer"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 2 -->
+                <div class="art-card group relative overflow-hidden rounded-2xl bg-white/5 border border-white/10 hover:border-white/20 cursor-pointer">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600&h=750&fit=crop" alt="Arte 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="px-3 py-1 bg-cyan-500/20 text-cyan-300 text-xs rounded-full border border-cyan-500/30">Digital</span>
+                            <span class="text-xs text-slate-500">•</span>
+                            <span class="text-xs text-slate-400">2024</span>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Harmonia Cósmica</h3>
+                        <p class="text-sm text-slate-400 mb-4">A conexão entre o universo e a consciência</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-cyan-500 to-blue-500 rounded-full"></div>
+                                <span class="text-sm text-slate-300">Lucas Andrade</span>
+                            </div>
+                            <i data-lucide="heart" class="w-5 h-5 text-slate-400 hover:text-pink-400 transition-colors cursor-pointer"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 3 -->
+                <div class="art-card group relative overflow-hidden rounded-2xl bg-white/5 border border-white/10 hover:border-white/20 cursor-pointer">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?w=600&h=750&fit=crop" alt="Arte 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="px-3 py-1 bg-orange-500/20 text-orange-300 text-xs rounded-full border border-orange-500/30">Expressionista</span>
+                            <span class="text-xs text-slate-500">•</span>
+                            <span class="text-xs text-slate-400">2024</span>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Calor Humano</h3>
+                        <p class="text-sm text-slate-400 mb-4">A intensidade das conexões humanas</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-orange-500 to-red-500 rounded-full"></div>
+                                <span class="text-sm text-slate-300">Ana Costa</span>
+                            </div>
+                            <i data-lucide="heart" class="w-5 h-5 text-slate-400 hover:text-pink-400 transition-colors cursor-pointer"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/5 border border-white/10 rounded-full mb-6">
+                        <i data-lucide="palette" class="w-4 h-4 text-purple-400"></i>
+                        <span class="text-sm text-slate-300">Nossa Missão</span>
+                    </div>
+                    
+                    <h2 class="text-4xl md:text-5xl font-display font-semibold tracking-tight mb-6">
+                        Arte que <span class="gradient-text">Transforma</span>
+                    </h2>
+                    
+                    <p class="text-lg text-slate-300 mb-6 leading-relaxed">
+                        Visuals Emotion nasceu da crença de que a arte visual tem o poder de despertar, curar e transformar emoções humanas.
+                    </p>
+                    
+                    <p class="text-slate-400 mb-8 leading-relaxed">
+                        Cada obra em nossa plataforma é cuidadosamente selecionada para criar uma experiência emocional autêntica, conectando artistas visionários com almas sensíveis ao redor do mundo.
+                    </p>
+                    
+                    <div class="grid grid-cols-3 gap-6 mb-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-semibold gradient-text mb-2">500+</div>
+                            <div class="text-sm text-slate-400">Obras</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-semibold gradient-text mb-2">150+</div>
+                            <div class="text-sm text-slate-400">Artistas</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-semibold gradient-text mb-2">50k+</div>
+                            <div class="text-sm text-slate-400">Visitantes</div>
+                        </div>
+                    </div>
+                    
+                    <button class="px-8 py-4 bg-white/5 border border-white/10 rounded-xl text-white font-medium hover:bg-white/10 transition-colors hover-lift">
+                        <span class="flex items-center gap-2">
+                            Conheça Nossa História
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </span>
+                    </button>
+                </div>
+                
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-3xl blur-3xl"></div>
+                    <div class="relative grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <div class="aspect-square rounded-2xl overflow-hidden border border-white/10">
+                                <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?w=300&h=300&fit=crop" alt="Detalhes" class="w-full h-full object-cover">
+                            </div>
+                            <div class="aspect-[4/5] rounded-2xl overflow-hidden border border-white/10">
+                                <img src="https://images.unsplash.com/photo-1759268293279-d07e90bd048f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=627" alt="Arte" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <div class="space-y-4 pt-12">
+                            <div class="aspect-[4/5] rounded-2xl overflow-hidden border border-white/10">
+                                <img src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=300&h=375&fit=crop" alt="Criação" class="w-full h-full object-cover">
+                            </div>
+                            <div class="aspect-square rounded-2xl overflow-hidden border border-white/10">
+                                <img src="https://images.unsplash.com/photo-1547826039-bfc35e0f1ea8?w=300&h=300&fit=crop" alt="Expressão" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 px-6 bg-gradient-to-r from-purple-950/50 to-pink-950/50 border-y border-white/10">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-display font-semibold tracking-tight mb-6">
+                Pronto para Sentir?
+            </h2>
+            <p class="text-lg text-slate-300 mb-10 max-w-2xl mx-auto">
+                Junte-se à nossa comunidade de apreciadores de arte e descubra obras que vão tocar sua alma.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <button class="w-full sm:w-auto px-8 py-4 bg-white text-slate-950 rounded-xl font-medium hover:bg-slate-100 transition-colors hover-lift">
+                    Começar Agora
+                </button>
+                <button class="w-full sm:w-auto px-8 py-4 bg-white/5 border border-white/10 rounded-xl text-white font-medium hover:bg-white/10 transition-colors hover-lift">
+                    Saber Mais
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contato" class="py-16 px-6 border-t border-white/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="md:col-span-2">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-xl font-semibold tracking-tight">Visuals Emotion</span>
+                    </div>
+                    <p class="text-slate-400 mb-6 max-w-sm">
+                        Conectando pessoas através da arte visual e das emoções que ela desperta.
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <a href="#" class="w-10 h-10 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center hover:bg-white/10 transition-colors">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center hover:bg-white/10 transition-colors">
+                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center hover:bg-white/10 transition-colors">
+                            <i data-lucide="youtube" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Explorar</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Galeria</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Artistas</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Coleções</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Exposições</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Contato</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Sobre Nós</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Blog</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Suporte</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-white transition-colors text-sm">Parcerias</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-sm text-slate-400">© 2024 Visuals Emotion. Todos os direitos reservados.</p>
+                <div class="flex items-center gap-6 text-sm text-slate-400">
+                    <a href="#" class="hover:text-white transition-colors">Privacidade</a>
+                    <a href="#" class="hover:text-white transition-colors">Termos</a>
+                    <a href="#" class="hover:text-white transition-colors">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
